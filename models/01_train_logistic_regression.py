@@ -241,7 +241,7 @@ class LogisticRegressionModel:
             "number_of_classes": int(len(self.class_names)),
             "classes": self.class_names,
             "parameters": {
-                "C": self.model.C,
+                "alpha": self.model.alpha,
                 "solver": self.model.solver,
                 "max_iter": self.model.max_iter,
                 "random_state": 42,
