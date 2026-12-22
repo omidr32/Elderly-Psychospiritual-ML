@@ -127,7 +127,7 @@ class LogisticRegressionOptimization:
         print("Input: cleaned raw text (answer_clean)")
 
     def optimize_model(self):
-        """Find the best alpha and solver with fold-specific TF-IDF and grouped cross-validation."""
+        """Find the best alpha with fold-specific TF-IDF and grouped cross-validation."""
         cv = StratifiedGroupKFold(
             n_splits=5,
             shuffle=True,
